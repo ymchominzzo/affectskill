@@ -5,8 +5,9 @@
 - [facial-facs](facial-facs/SKILL.md): 표정 근육(FACS AU), 강도 A–E
 - [body-signals](body-signals/SKILL.md): 자세·호흡·홍조·체온·손동작
 - [acting-physical](acting-physical/SKILL.md): 연기 신체 기술(Laban Effort, Chekhov 심리적 제스처)
+- [emotion-timeline](emotion-timeline/SKILL.md): 감정 연기 물리 분해, 3계층 프롬프트(전역 제어→샷 타임라인→연기 제어), 금지 조건, 대사 상태 전이
 
-원칙: 감정 이름만 선언하지 말고 신체 신호로 번역해 선언한다. 강도는 단계로.
+원칙: 감정 이름만 선언하지 말고 신체 신호로 번역해 선언한다. 강도는 단계로. 추상어는 지우고 초 단위 타임라인에 물리적 증거와 금지 조건(아직 아님)으로 쓴다. FACS는 보조, 자연어가 먼저다.
 한계: 신체 신호는 감정의 증거가 아니라 표현 양식이다. 같은 신호가 다른 감정일 수 있다.
 
 ## 연결점
